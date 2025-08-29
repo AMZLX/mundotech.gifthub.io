@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mundo Tech | Tecnología para el Entretenimiento</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #1a1a1a;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding-bottom: 50px;
+    }
+    a { text-decoration: none; color: inherit; }
+    header {
+      background-color: #111;
+      padding: 45px 20px 20px;
+      text-align: center;
+      border-bottom: 3px solid #444;
+    }
+    header h1 {
+      font-size: 2.7rem;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .intro {
+      background-color: #222;
+      text-align: center;
+      padding: 20px 25px;
+      font-size: 1.1rem;
+      color: #ccc;
+      border-bottom: 1px solid #333;
+      max-width: 900px;
+      margin: 0 auto 40px;
+      border-radius: 8px;
+    }
+    main {
+      padding: 0 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 22px;
+      margin-bottom: 50px;
+    }
+    .card {
+      background-color: #2a2a2a;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      text-align: center;
+      padding-bottom: 15px;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(255,255,255,0.08);
+    }
+    .card img {
+      width: 100%;
+      height: 165px;
+      object-fit: cover;
+      display: block;
+    }
+    .card p {
+      margin-top: 12px;
+      color: #ddd;
+      font-weight: 600;
+      font-size: 1.1rem;
+      user-select: none;
+    }
+    section.detalle {
+      background-color: #1f1f1f;
+      margin-bottom: 50px;
+      border-left: 6px solid #444;
+      padding: 30px 25px;
+      border-radius: 10px;
+      box-shadow: inset 1px 1px 5px rgba(0,0,0,0.4);
+    }
+    section.detalle h2 {
+      margin-bottom: 15px;
+      color: #fff;
+      font-size: 2rem;
+      font-weight: 700;
+    }
+    section.detalle p {
+      color: #bbb;
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+      text-align: justify;
+    }
+    iframe {
+      width: 100%;
+      height: 340px;
+      margin-top: 18px;
+      border-radius: 8px;
+      border: none;
+      box-shadow: 0 0 12px rgba(0,0,0,0.4);
+    }
+    .volver-inicio {
+      text-align: center;
+      margin: 30px 0 60px;
+    }
+    .volver-inicio a {
+      background-color: #333;
+      color: #eee;
+      padding: 14px 28px;
+      border-radius: 7px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      display: inline-block;
+      transition: background 0.3s ease;
+    }
+    .volver-inicio a:hover {
+      background-color: #555;
+    }
+    @media (max-width: 650px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .intro {
+        font-size: 1rem;
+        padding: 15px 20px;
+        margin-bottom: 30px;
+      }
+      .card img {
+        height: 140px;
+      }
+      section.detalle h2 {
+        font-size: 1.6rem;
+      }
+      section.detalle p {
+        font-size: 1rem;
+      }
+      iframe {
+        height: 260px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header id="top">
+    <h1>Mundo Tech</h1>
+    <p class="intro">
+      En esta página descubrirás los dispositivos que han revolucionado la forma en que consumimos entretenimiento en casa. Desde tecnologías clásicas que aún brillan por su calidad, hasta soluciones modernas que permiten llevar la experiencia audiovisual a otro nivel. Conoce en detalle cada opción y aprende a integrarlas en tu hogar para disfrutar al máximo.
+    </p>
+  </header>
+
+  <main>
+
+    <section class="grid">
+      <a href="#bluray" class="card" aria-label="Sección Blu-ray">
+        <img src="img/bli.jfif">
+        <p>Blu-ray</p>
+      </a>
+      <a href="#hdtv" class="card" aria-label="Sección HDTV">
+        <img src="img/ht.jfif">
+        <p>HDTV</p>
+      </a>
+      <a href="#hometheater" class="card" aria-label="Sección Home Theater">
+        <img src="img/The.jfif">
+        <p>Home Theater</p>
+      </a>
+      <a href="#iptv" class="card" aria-label="Sección IPTV">
+        <img src="img/ip.jfif">
+        <p>IPTV</p>
+      </a>
+      <a href="#tvbox" class="card" aria-label="Sección TV Box">
+       <img src="img/tv.jfif">
+        <p>TV Box</p>
+      </a>
+      <a href="#chromecast" class="card" aria-label="Sección Chromecast">
+        <img src="img/chrome.jpg">
+        <p>Chromecast</p>
+      </a>
+    </section>
+
+    
+    <section id="bluray" class="detalle" tabindex="0">
+      <h2>Blu-ray</h2>
+      <p>
+        El formato Blu-ray fue desarrollado para satisfacer la creciente demanda de alta calidad en video y audio físico, superando ampliamente las capacidades del DVD tradicional. Un disco Blu-ray estándar puede almacenar hasta 25 GB en una sola capa y 50 GB en formato de doble capa, lo que permite la reproducción de contenido en resolución Full HD (1080p) y en discos más recientes, hasta 4K UHD.
+      </p>
+      <p>
+        Este formato no solo se destaca por la calidad visual, sino también por su soporte de audio multicanal avanzado, incluyendo Dolby TrueHD y DTS-HD Master Audio, los cuales ofrecen sonido sin compresión para una experiencia sonora inmersiva. Además, los discos Blu-ray pueden incluir características interactivas como menús avanzados, contenido adicional y conectividad a internet para descargar material extra a través de BD-Live.
+      </p>
+      <p>
+        Aunque el streaming ha ganado popularidad, el Blu-ray sigue siendo preferido por coleccionistas, cinéfilos y audiófilos que valoran la calidad inalterada y la propiedad física de sus películas favoritas. Su resistencia al buffering y la dependencia de una conexión a internet lo hacen ideal para quienes buscan la máxima fidelidad audiovisual en sus hogares.
+      </p>
+      <iframe width="560" height="315" 
+src="https://www.youtube.com/embed/H-jxTzFrnpg" 
+title="YouTube video player" 
+frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+allowfullscreen>
+</iframe>
+    </section>
+
+    
+    <section id="hdtv" class="detalle" tabindex="0">
+      <h2>HDTV</h2>
+      <p>
+        HDTV, abreviatura de High Definition Television, revolucionó el mundo del entretenimiento doméstico al ofrecer una calidad de imagen muy superior a la televisión estándar (SD). Las resoluciones típicas incluyen 720p y 1080p, con una relación de aspecto panorámica de 16:9 que proporciona una imagen más envolvente y cinematográfica.
+      </p>
+      <p>
+        La llegada del HDTV implicó mejoras significativas en la nitidez, el color y la fidelidad visual. Muchos televisores HDTV incorporan tecnologías adicionales como escalado de imagen para mejorar contenido de menor resolución, reducción de ruido y modos específicos para cine, deportes o videojuegos que optimizan la experiencia según el tipo de contenido.
+      </p>
+      <p>
+        Aunque la industria avanza hacia el 4K y 8K, el HDTV sigue siendo una opción accesible y confiable, especialmente para espacios secundarios o usuarios con presupuestos más ajustados. Su compatibilidad con la mayoría de las señales y dispositivos actuales garantiza una experiencia visual satisfactoria y consistente.
+      </p>
+      <iframe width="560" height="315" 
+src="https://www.youtube.com/embed/pnm4kkMZGos" 
+title="YouTube video player" 
+frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+allowfullscreen>
+</iframe>
+    </section>
+
+    
+    <section id="hometheater" class="detalle" tabindex="0">
+      <h2>Home Theater</h2>
+      <p>
+        Un sistema Home Theater transforma la experiencia de ver películas y escuchar música en casa al ofrecer sonido envolvente de alta calidad que simula la acústica de una sala de cine profesional. Estos sistemas suelen estar compuestos por varios altavoces estratégicamente colocados — frontales, central, laterales, traseros y subwoofer — para crear una experiencia auditiva tridimensional.
+      </p>
+      <p>
+        Los receptores AV que acompañan estos sistemas pueden decodificar formatos de audio avanzados como Dolby Atmos y DTS:X, que añaden una dimensión vertical al sonido, permitiendo que los efectos se muevan por encima del oyente, aumentando la inmersión. Además, muchos sistemas incluyen opciones de calibración automática para adaptar el sonido a la acústica de la habitación.
+      </p>
+      <p>
+        Más allá del sonido, los Home Theaters modernos suelen integrar tecnologías de video 4K HDR y conexiones HDMI múltiples, facilitando la conexión de consolas, reproductores Blu-ray y otros dispositivos. Esta combinación asegura que tanto la imagen como el sonido trabajen en armonía para ofrecer una experiencia cinematográfica completa sin salir de casa.
+      </p>
+      <iframe width="560" height="315"
+  src="https://www.youtube.com/embed/zA18_bS9Z7k"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen>
+</iframe>
+    </section>
+
+    
+    <section id="iptv" class="detalle" tabindex="0">
+      <h2>IPTV</h2>
+      <p>
+        IPTV (Internet Protocol Television) es una tecnología que permite la transmisión de señales de televisión a través de redes de internet, en lugar de usar los métodos tradicionales como satélite o cable. Esto brinda a los usuarios acceso a miles de canales, programas y contenido bajo demanda de forma flexible y personalizada.
+      </p>
+      <p>
+        Entre las ventajas de IPTV destacan la posibilidad de ver contenido en múltiples dispositivos — televisores inteligentes, computadoras, tablets o smartphones — así como la opción de pausar, retroceder y grabar programas. Además, la tecnología soporta servicios interactivos y guías electrónicas de programas que mejoran la experiencia del usuario.
+      </p>
+      <p>
+        Para funcionar, IPTV requiere una conexión a internet estable y de buena velocidad, y usualmente se accede mediante aplicaciones o decodificadores específicos. Su popularidad ha crecido exponencialmente gracias a la conveniencia que ofrece, especialmente en mercados donde el acceso a televisión tradicional es limitado o costoso.
+      </p>
+      <iframe width="560" height="315"
+  src="https://www.youtube.com/embed/-WiZHd9YAWY"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen>
+</iframe>
+    </section>
+
+    
+    <section id="tvbox" class="detalle" tabindex="0">
+      <h2>TV Box</h2>
+      <p>
+        Los dispositivos TV Box son pequeños reproductores multimedia que convierten televisores convencionales en Smart TVs. Funcionan con sistemas operativos como Android, lo que permite instalar aplicaciones, navegar por internet y acceder a servicios de streaming como Netflix, YouTube, Amazon Prime, entre otros.
+      </p>
+      <p>
+        Además de streaming, muchos TV Box incluyen soporte para juegos, navegación web, reproducción de contenido local y funciones de grabación. Algunos modelos avanzados soportan resoluciones hasta 4K, HDR, y cuentan con puertos HDMI, USB y conexión Wi-Fi o Ethernet para una experiencia fluida.
+      </p>
+      <p>
+        Su facilidad de uso y precio accesible los ha convertido en una solución popular para quienes desean modernizar su sistema de entretenimiento sin cambiar de televisor. También son útiles en contextos donde no se dispone de Smart TVs o se busca un equipo dedicado para multimedia.
+      </p>
+      <iframe width="560" height="315"
+  src="https://www.youtube.com/embed/NZxhBiFklis"
+  title="¿Qué es un ANDROID TV BOX?"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen>
+</iframe>
+    </section>
+
+    
+    <section id="chromecast" class="detalle" tabindex="0">
+      <h2>Chromecast</h2>
+      <p>
+        Chromecast, desarrollado por Google, es un dispositivo compacto que se conecta al puerto HDMI de cualquier televisor, permitiendo enviar contenido multimedia desde dispositivos móviles o computadoras al televisor de forma inalámbrica. Es ideal para transmitir videos, música, fotos y aplicaciones compatibles con solo unos toques.
+      </p>
+      <p>
+        A través de la red Wi-Fi, Chromecast permite la reproducción en streaming sin consumir los recursos del dispositivo desde donde se envía, garantizando una experiencia estable y fluida. Además, se integra con asistentes de voz como Google Assistant, facilitando el control por comandos verbales.
+      </p>
+      <p>
+        Es compatible con una amplia gama de aplicaciones populares y ofrece funciones como duplicación de pantalla y soporte para resoluciones HD y 4K en sus versiones más recientes. Su simplicidad y versatilidad lo han hecho uno de los dispositivos de streaming más populares del mercado.
+      </p>
+      <iframe width="560" height="315"
+  src="https://www.youtube.com/embed/Ek_lUrqL2LI"
+  title="What Is Chromecast? | Simple Explanation of How It Works"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen>
+</iframe>
+    </section>
+
+    
+    <section id="recursos" class="detalle" tabindex="0">
+      <h2>Recursos y Enlaces</h2>
+      <p>
+        A continuación encontrarás una lista con algunos conceptos básicos de la tecnología para el entretenimiento, y también enlaces externos donde podrás ampliar la información:
+      </p>
+
+      
+      <h3>Conceptos Clave</h3>
+      <ul>
+        <li>Alta definición y ultra alta definición</li>
+        <li>Streaming y transmisión en línea</li>
+        <li>Sonido envolvente y formatos de audio avanzados</li>
+        <li>Dispositivos multimedia de nueva generación</li>
+      </ul>
+
+      
+      <h3>Fuentes Recomendadas</h3>
+      <ul>
+        <li><a href="https://es.wikipedia.org/wiki/Blu-ray_Disc" target="_blank" rel="noopener noreferrer">Wikipedia: Blu-ray Disc</a></li>
+        <li><a href="https://es.wikipedia.org/wiki/Televisi%C3%B3n_de_alta_definici%C3%B3n" target="_blank" rel="noopener noreferrer">Wikipedia: Televisión de alta definición (HDTV)</a></li>
+        <li><a href="https://www.dolby.com/es/technologies/dolby-atmos/" target="_blank" rel="noopener noreferrer">Dolby (oficial): ¿Qué es Dolby Atmos?</a></li>
+        <li><a href="https://dts.com/" target="_blank" rel="noopener noreferrer">DTS (oficial): DTS:X</a></li>
+        <li><a href="https://es.wikipedia.org/wiki/Televisi%C3%B3n_por_protocolo_de_internet" target="_blank" rel="noopener noreferrer">Wikipedia: IPTV</a></li>
+        <li><a href="https://www.android.com/intl/es-419/tv/" target="_blank" rel="noopener noreferrer">Android TV (sitio oficial)</a></li>
+        <li><a href="https://support.google.com/chromecast/?hl=es" target="_blank" rel="noopener noreferrer">Soporte de Chromecast (oficial)</a></li>
+        <li><a href="https://es.wikipedia.org/wiki/Chromecast" target="_blank" rel="noopener noreferrer">Wikipedia: Chromecast</a></li>
+        <li><a href="https://www.xataka.com/categoria/analisis" target="_blank" rel="noopener noreferrer">Xataka: Análisis</a></li>
+        <li><a href="https://www.cnet.com/es/tech/" target="_blank" rel="noopener noreferrer">CNET en Español – Tecnología</a></li>
+      </ul>
+    </section>
+
+    <div class="volver-inicio">
+      <a href="#top">⬆ Volver al inicio</a>
+    </div>
+
+  </main>
+
+</body>
+</html>
